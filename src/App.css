@@ -1,0 +1,324 @@
+:root {
+  color-scheme: dark;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  
+  --color-bg-primary: #0f172a;
+  --color-bg-secondary: #1e293b;
+  --color-bg-tertiary: #334155;
+  
+  --color-indigo: #4f46e5;
+  --color-indigo-hover: #4338ca;
+  --color-indigo-light: #818cf8;
+  
+  --color-emerald: #10b981;
+  --color-emerald-hover: #059669;
+  --color-emerald-light: #6ee7b7;
+  
+  --color-red: #ef4444;
+  --color-red-hover: #dc2626;
+  
+  --color-amber: #f59e0b;
+  --color-amber-hover: #d97706;
+  
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+}
+
+body,
+html,
+#root {
+  min-height: 100%;
+  margin: 0;
+  background: var(--color-bg-primary);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg-primary);
+}
+
+.app-header {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  color: #ffffff;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.app-title {
+  color: var(--color-indigo-light);
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  transition: all 0.3s ease;
+}
+
+.app-title:hover {
+  color: var(--color-indigo);
+  text-shadow: 0 0 20px rgba(129, 140, 248, 0.4);
+}
+
+.app-nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 0;
+  margin-left: 32px;
+}
+
+.app-nav a {
+  color: var(--color-slate-400);
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(148, 163, 184, 0.05);
+  transition: all 0.3s ease;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.app-nav a:hover {
+  background: var(--color-indigo);
+  color: white;
+  border-color: var(--color-indigo);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.app-main {
+  flex: 1;
+  padding: 32px;
+  background: var(--color-bg-primary);
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  color: #ffffff;
+  letter-spacing: -1px;
+}
+
+p {
+  margin: 0 0 24px;
+  color: var(--color-slate-400);
+  font-size: 0.95rem;
+}
+
+.card-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card-link,
+.button-primary,
+.button-secondary,
+.button-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.card-link,
+.button-secondary {
+  background: var(--color-bg-secondary);
+  color: var(--color-slate-400);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.card-link:hover,
+.button-secondary:hover {
+  background: var(--color-slate-700);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.button-primary {
+  background: var(--color-indigo);
+  color: white;
+  border: 1px solid transparent;
+}
+
+.button-primary:hover {
+  background: var(--color-indigo-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+}
+
+.button-danger {
+  background: var(--color-red);
+  color: white;
+  border: 1px solid transparent;
+}
+
+.button-danger:hover {
+  background: var(--color-red-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(239, 68, 68, 0.3);
+}
+
+.button-primary:hover,
+.button-secondary:hover,
+.card-link:hover {
+  opacity: 0.95;
+}
+
+.table-card,
+.form-card {
+  background: var(--color-bg-secondary);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.table-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-card th,
+.table-card td {
+  text-align: left;
+  padding: 14px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.table-card th {
+  color: var(--color-indigo-light);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table-card tr:last-child td {
+  border-bottom: none;
+}
+
+.table-card tr:hover {
+  background: rgba(79, 70, 229, 0.05);
+}
+
+.form-card label {
+  display: block;
+  margin-bottom: 16px;
+  color: var(--color-slate-400);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.form-card input,
+.form-card select {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: var(--color-bg-primary);
+  color: white;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+  border-color: var(--color-indigo);
+  background: var(--color-bg-secondary);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.checkbox-group {
+  margin-bottom: 20px;
+}
+
+.checkbox-item {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--color-slate-400);
+  font-weight: 500;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.filter-bar {
+  margin-bottom: 24px;
+}
+
+.filter-bar select {
+  margin-top: 8px;
+  background: var(--color-bg-secondary);
+  color: white;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.filter-bar select:focus {
+  border-color: #d4af37;
+}
+
+@media (max-width: 720px) {
+  .app-nav {
+    justify-content: flex-start;
+  }
+
+  .page-header {
+    align-items: stretch;
+
+   
+  }
+
+  .page-header>* {
+    width: 100%;
+  }
+}

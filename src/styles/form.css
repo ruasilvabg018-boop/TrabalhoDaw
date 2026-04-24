@@ -1,0 +1,119 @@
+.create-container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 32px;
+}
+
+.create-container h2 {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 1.8rem;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+}
+
+.create-container > p {
+    text-align: center;
+    color: var(--color-slate-400);
+    margin-bottom: 32px;
+    font-size: 0.9rem;
+}
+
+.create-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: var(--color-bg-secondary);
+    border: 1px solid rgba(148, 163, 184, 0.1);
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--color-slate-300);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+    padding: 12px 14px;
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 10px;
+    font-size: 0.95rem;
+    background: var(--color-bg-primary);
+    color: white;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.form-row input::placeholder,
+.form-row select::placeholder,
+.form-row textarea::placeholder {
+    color: var(--color-slate-500);
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+    border-color: var(--color-indigo);
+    background: var(--color-bg-secondary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.form-row input[type="file"] {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.form-row img {
+    margin: 12px 0;
+    border-radius: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.1);
+    transition: all 0.3s ease;
+}
+
+.form-row img:hover {
+    border-color: var(--color-indigo);
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+}
+
+.button-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.button-row button {
+    background-color: var(--color-indigo);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.button-row button:hover {
+    background-color: var(--color-indigo-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(79, 70, 229, 0.3);
+}
+
+.button-row button:active {
+    transform: translateY(0px);
+}

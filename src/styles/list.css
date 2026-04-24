@@ -1,0 +1,172 @@
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 32px;
+}
+
+.container h1 {
+    text-align: left;
+    margin: 0 0 8px 0;
+    font-size: 2.2rem;
+    color: #ffffff;
+    letter-spacing: -1px;
+}
+
+.container > p {
+    color: var(--color-slate-400);
+    margin-bottom: 24px;
+    font-size: 0.9rem;
+}
+
+.container a:first-of-type button {
+    margin-bottom: 28px;
+    background: var(--color-indigo);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.container a:first-of-type button:hover {
+    background: var(--color-indigo-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(79, 70, 229, 0.3);
+}
+
+.card {
+    background: var(--color-bg-secondary);
+    border: 1px solid rgba(148, 163, 184, 0.1);
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+    background: var(--color-slate-700);
+    border-color: rgba(79, 70, 229, 0.2);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+.card > div:first-child {
+    flex: 1;
+}
+
+.card strong {
+    font-size: 1.1rem;
+    color: #ffffff;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin: 6px 0;
+    color: var(--color-slate-400);
+    font-size: 0.9rem;
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid rgba(79, 70, 229, 0.3);
+    transition: all 0.3s ease;
+    margin-top: 12px;
+}
+
+.card img:hover {
+    border-color: var(--color-indigo);
+    box-shadow: 0 0 16px rgba(79, 70, 229, 0.4);
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.actions a {
+    text-decoration: none;
+}
+
+.edit-btn {
+    background-color: var(--color-indigo);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.edit-btn:hover {
+    background-color: var(--color-indigo-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.delete-btn {
+    background-color: var(--color-red);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+    background-color: var(--color-red-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+.delete-btn:active {
+    transform: translateY(0px);
+}
+
+.edit-btn:active {
+    transform: translateY(0px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .actions {
+        width: 100%;
+    }
+
+    .edit-btn,
+    .delete-btn {
+        flex: 1;
+        text-align: center;
+    }
+
+    .container {
+        padding: 16px;
+    }
+
+    .container h1 {
+        font-size: 1.8rem;
+    }
+}
